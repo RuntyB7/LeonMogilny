@@ -20,8 +20,8 @@
 
 title: Leon Mogilny
 description: Leon Mogilny's portfolio.
-baseurl: "/runtyb7.github.io/LeonMogilny/" # the subpath of your site, e.g. /blog
-url: "" # the base hostname & protocol for your site, e.g. http://example.com
+baseurl: "/LeonMogilny" # the subpath of your site, e.g. /blog
+url: "https://runtyb7.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 header_pages:
   - index.markdown
   - about.markdown
