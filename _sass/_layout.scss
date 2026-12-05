@@ -6,7 +6,8 @@
 .home-scene { min-height:550px; height:550px; position:relative; padding:3rem 5%; display:grid; grid-template-columns:1fr 1fr; align-items:center; gap:2rem; }
 .intro { position:relative; } .intro h1 { font-size:clamp(2.5rem,5vw,5rem); line-height:1.12; margin:1rem 0; } .intro p { font-family:ui-monospace,Consolas,monospace; }
 .name-ledge,.intro-ledge,.spawn-ledge { height:3px; background:var(--gold); width:140px; }
-.intro-ledge { margin-left:auto; } .cursor { color:var(--gold); }
+.intro-ledge { margin-left:auto; } /* The title underscore is drawn as a bar so its box is exactly the ledge the player stands on. */
+.cursor { display:inline-block; width:.55em; height:.09em; margin-left:.05em; background:var(--gold); vertical-align:-.05em; }
 .project-field { position:relative; height:400px; }
 .project-card { position:absolute; display:grid; place-items:center; text-align:center; text-decoration:none; color:var(--gold); border:2px solid var(--ink); border-top-color:var(--gold); border-radius:12px; width:clamp(135px,38%,220px); min-height:54px; padding:.7rem; bottom:calc((var(--slot) - 1)*94px + 12px); left:12%; }
 .project-card:nth-child(even) { left:48%; } .project-card:hover,.action:hover { background:#4c377e; }
