@@ -1,6 +1,0 @@
-#player { position:absolute; z-index:20; left:0; top:0; width:var(--player-w); height:var(--player-h); pointer-events:none; will-change:transform; }
-#player span { position:absolute; display:block; } #player .head { left:6px; top:0; width:12px; height:12px; border-radius:50%; background:#eee; border:2px solid #151222; } #player .body { left:5px; top:12px; width:14px; height:13px; background:#8e81bf; border:2px solid #151222; } #player .feet { left:5px; top:25px; width:14px; height:7px; border-left:5px solid #eee; border-right:5px solid #eee; }
-#interaction-hint { position:absolute; z-index:21; left:0; top:0; background:var(--header); color:var(--gold); border:1px solid var(--gold); border-radius:5px; padding:2px 7px; font-size:.75rem; pointer-events:none; white-space:nowrap; }
-#game-help { position:fixed; bottom:10px; left:50%; transform:translateX(-50%); z-index:30; background:var(--header); padding:.4rem .8rem; border:1px solid var(--line); border-radius:6px; font-size:.75rem; text-align:center; }
-.collectible { position:absolute; color:var(--gold); font-size:25px; line-height:1; pointer-events:none; } .home-star { top:53px; left:5%; } .project-star { top:-30px; left:50%; }
-.playing [data-platform] { box-shadow:0 -2px 0 var(--gold); }

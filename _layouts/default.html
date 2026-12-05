@@ -8,11 +8,9 @@
 </head>
 <body>
   {% include header.html %}
-  <main id="world" tabindex="-1">
+  <main>
     {{ content }}
   </main>
-  {% include game-hud.html %}
   <footer class="footer">{{ site.title | escape }} · Software portfolio</footer>
-  <script type="module" src="{{ '/assets/js/main.js' | relative_url }}"></script>
 </body>
 </html>

@@ -1,12 +1,10 @@
 .site-header { position:relative; z-index:2; display:flex; align-items:center; gap:1rem; padding:1rem 5%; min-height:72px; background:var(--header); flex-wrap:wrap; }
 .brand { display:grid; place-items:center; width:40px; height:40px; background:var(--ink); color:var(--header); border-radius:7px; text-decoration:none; font-weight:800; }
-.stars { color:var(--gold); letter-spacing:2px; font-size:1.25rem; }
 .site-header nav { display:flex; gap:1.3rem; margin-left:auto; } .site-header nav a { text-decoration:none; } .site-header nav a:hover { color:var(--gold); }
-#play-toggle,#menu-toggle,#settings-toggle { color:var(--gold); }
 .home-scene { min-height:550px; height:550px; position:relative; padding:3rem 5%; display:grid; grid-template-columns:1fr 1fr; align-items:center; gap:2rem; }
 .intro { position:relative; } .intro h1 { font-size:clamp(2.5rem,5vw,5rem); line-height:1.12; margin:1rem 0; } .intro p { font-family:ui-monospace,Consolas,monospace; }
-.name-ledge,.intro-ledge,.spawn-ledge { height:3px; background:var(--gold); width:140px; }
-.intro-ledge { margin-left:auto; } /* The title underscore is drawn as a bar so its box is exactly the ledge the player stands on. */
+.name-ledge,.intro-ledge,.page-ledge { height:3px; background:var(--gold); width:140px; }
+.intro-ledge { margin-left:auto; } /* The title underscore, drawn as a gold bar. */
 .cursor { display:inline-block; width:.55em; height:.09em; margin-left:.05em; background:var(--gold); vertical-align:-.05em; }
 .project-field { position:relative; height:400px; }
 .project-card { position:absolute; display:grid; place-items:center; text-align:center; text-decoration:none; color:var(--gold); border:2px solid var(--ink); border-top-color:var(--gold); border-radius:12px; width:clamp(135px,38%,220px); min-height:54px; padding:.7rem; bottom:calc((var(--slot) - 1)*94px + 12px); left:12%; }
@@ -24,5 +22,3 @@
 .project-page>.ground,.simple-page>.ground { margin-top:2rem; }
 @media(max-width:760px) { .home-scene { height:auto; display:block; padding-bottom:5rem; } .project-field { height:auto; display:grid; grid-template-columns:1fr 1fr; gap:1rem; margin-top:2rem; } .project-card,.project-card:nth-child(even) { position:relative; left:auto; bottom:auto; width:100%; } .site-header nav { margin-left:0; } .project-facts { grid-template-columns:1fr; } }
 
-.bonus-ledge { position:absolute; top:85px; left:5%; width:90px; height:3px; background:var(--gold); }
-@media(max-width:760px) { .bonus-ledge { display:none; } }

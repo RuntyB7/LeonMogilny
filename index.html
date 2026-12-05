@@ -7,10 +7,10 @@ title: Home
 {%- assign archived = projects | where: "archived", true -%}
 <section class="home-scene" id="projects">
   <div class="intro">
-    <div class="name-ledge platform" data-platform></div>
-    <h1>&gt; Leon<br>Mogilny<span class="cursor platform" data-platform aria-hidden="true"></span></h1>
+    <div class="name-ledge" aria-hidden="true"></div>
+    <h1>&gt; Leon<br>Mogilny<span class="cursor" aria-hidden="true"></span></h1>
     <p>Computer science graduate.<br>Software developer and creative person.</p>
-    <div class="intro-ledge platform" data-platform></div>
+    <div class="intro-ledge" aria-hidden="true"></div>
   </div>
   <div class="project-field" aria-label="Selected projects">
     {%- for project in featured %}
@@ -20,11 +20,9 @@ title: Home
   {%- if archived.size > 0 %}
   <nav class="archive-shelf" aria-label="Archived projects">
     {%- for project in archived %}
-    <a class="archive-link platform" data-platform data-interactable href="{{ project.url | relative_url }}">{{ project.title | escape }}</a>
+    <a class="archive-link" href="{{ project.url | relative_url }}">{{ project.title | escape }}</a>
     {%- endfor %}
   </nav>
   {%- endif %}
-  <div class="bonus-ledge platform" data-platform></div>
-  <span class="collectible home-star" data-collectible="home" hidden aria-hidden="true">★</span>
-  <div class="ground platform" data-platform data-spawn></div>
+  <div class="ground" aria-hidden="true"></div>
 </section>

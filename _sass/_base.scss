@@ -1,11 +1,10 @@
-:root { --bg:#27204d; --header:#1e163e; --gold:#f6b643; --ink:#f8f5ff; --muted:#c7bedf; --line:#806da6; --player-w:24px; --player-h:32px; }
+:root { --bg:#27204d; --header:#1e163e; --gold:#f6b643; --ink:#f8f5ff; --muted:#c7bedf; --line:#806da6; }
 * { box-sizing:border-box; }
 body { margin:0; background:var(--bg); color:var(--ink); font: 16px/1.55 system-ui,sans-serif; }
 a { color:inherit; } button { font:inherit; color:inherit; cursor:pointer; background:var(--header); border:1px solid var(--line); border-radius:6px; padding:.4rem .7rem; }
 a:focus-visible,button:focus-visible { outline:3px solid var(--gold); outline-offset:4px; }
-h1,h2,.project-card,.tech,.stars { font-family:ui-monospace,Consolas,monospace; }
+h1,h2,.project-card,.tech { font-family:ui-monospace,Consolas,monospace; }
 [hidden] { display:none !important; }
-#world:focus { outline:none; } /* focused programmatically in play mode only */
 .sr-only { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
 .footer { padding:1rem 5%; color:var(--muted); font-size:.85rem; }
 dialog { color:var(--ink); background:var(--header); border:1px solid var(--gold); border-radius:8px; max-width:90vw; } dialog::backdrop { background:#0008; }
