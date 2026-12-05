@@ -1,0 +1,23 @@
+---
+layout: default
+---
+<article class="project-page">
+  <div class="spawn-ledge platform" data-platform data-spawn></div>
+  <header class="project-heading"><h1>{{ page.title | escape }}</h1>{% if page.period %}<span>{{ page.period | escape }}</span>{% endif %}{% if page.archived %}<span class="badge">Archived</span>{% endif %}</header>
+  <p class="summary">{{ page.summary | escape }}</p>
+  <section class="project-facts platform" data-platform>
+    <div><h2>Background</h2><p>{{ page.background | escape }}</p></div>
+    <div><h2>Role</h2><p>{{ page.role | escape }}</p></div>
+    {% unless page.archived %}<span class="collectible project-star" data-collectible="{{ page.slug | escape }}" hidden aria-hidden="true">★</span>{% endunless %}
+  </section>
+  {% if page.technologies.size > 0 %}<h2 class="section-label">Technical features</h2>
+  <div class="tech-list">{% for tech in page.technologies %}<span class="tech platform" data-platform>{{ tech | escape }}</span>{% endfor %}</div>{% endif %}
+  <div class="project-actions">
+    {% if page.repository %}<a class="action platform" data-platform data-interactable href="{{ page.repository | escape }}">Code on GitHub</a>{% else %}<span class="action placeholder platform" data-platform>GitHub · TBD</span>{% endif %}
+    {% if page.demo %}<a class="action platform" data-platform data-interactable href="{{ page.demo | escape }}">Visit the project</a>{% else %}<span class="action placeholder platform" data-platform>Demo · TBD</span>{% endif %}
+  </div>
+  {% for media in page.media %}<figure class="media platform" data-platform><img src="{{ media.src | relative_url }}" alt="{{ media.alt | escape }}"><figcaption>{{ media.caption | escape }}</figcaption></figure>{% else %}<div class="media placeholder platform" data-platform>Project screenshot / GIF</div><div class="media placeholder platform" data-platform>Additional project media</div>{% endfor %}
+  <section class="project-content">{{ content }}</section>
+  <a class="action platform" data-platform data-interactable href="{{ '/' | relative_url }}">Return home</a>
+  <div class="ground platform" data-platform></div>
+</article>

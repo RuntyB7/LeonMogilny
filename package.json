@@ -1,0 +1,11 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "check:levels": "node tools/check-levels.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.63.0"
+  }
+}

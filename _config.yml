@@ -1,52 +1,33 @@
-# Welcome to Jekyll!
-#
-# This config file is meant for settings that affect your whole blog, values
-# which you are expected to set up once and rarely edit after that. If you find
-# yourself editing this file very often, consider using Jekyll's data files
-# feature for the data you need to update frequently.
-#
-# For technical reasons, this file is *NOT* reloaded automatically when you use
-# 'bundle exec jekyll serve'. If you change this file, please restart the server process.
-#
-# If you need help with YAML syntax, here are some quick references for you:
-# https://learn-the-web.algonquindesign.ca/topics/markdown-yaml-cheat-sheet/#yaml
-# https://learnxinyminutes.com/docs/yaml/
-#
-# Site settings
-# These are used to personalize your new site. If you look in the HTML files,
-# you will see them accessed via {{ site.title }}, {{ site.email }}, and so on.
-# You can create any custom variable you would like, and they will be accessible
-# in the templates via {{ site.myvariable }}.
-
+# Site settings, available in templates as {{ site.title }} etc.
 title: Leon Mogilny
-description: Leon Mogilny's portfolio.
-baseurl: "/LeonMogilny" # the subpath of your site, e.g. /blog
-url: "https://runtyb7.github.io" # the base hostname & protocol for your site, e.g. http://example.com
-header_pages:
-  - index.markdown
-  - about.markdown
+description: Software developer and creative person.
+url: "https://runtyb7.github.io"
+baseurl: "/LeonMogilny"
 
-# Build settings
-theme: minima
-plugins:
-  - jekyll-feed
+# Portfolio projects live in _projects/ and render with _layouts/project.html.
+# Front matter: see README.md, "Content model".
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
 
-# Exclude from processing.
-# The following items will not be processed, by default.
-# Any item listed under the `exclude:` key here will be automatically added to
-# the internal "default list".
-#
-# Excluded items can be processed by explicitly listing the directories or
-# their entries' file path in the `include:` list.
-#
-# exclude:
-#   - .sass-cache/
-#   - .jekyll-cache/
-#   - gemfiles/
-#   - Gemfile
-#   - Gemfile.lock
-#   - node_modules/
-#   - vendor/bundle/
-#   - vendor/cache/
-#   - vendor/gems/
-#   - vendor/ruby/
+defaults:
+  - scope:
+      path: ""
+      type: projects
+    values:
+      layout: project
+
+sass:
+  style: compressed
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - package.json
+  - package-lock.json
+  - node_modules/
+  - tests/
+  - tools/
+  - vendor/

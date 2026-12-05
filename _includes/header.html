@@ -1,0 +1,21 @@
+{%- comment -%} One star on the home page plus one per featured (non-archived) project. {%- endcomment -%}
+{%- assign featured = site.projects | where_exp: "p", "p.archived != true" -%}
+{%- assign star_total = featured.size | plus: 1 -%}
+<header class="site-header" id="site-header">
+  <a class="brand" href="{{ '/' | relative_url }}" aria-label="Home" data-hit>LM</a>
+  <div class="stars" id="stars" data-total="{{ star_total }}" aria-label="0 of {{ star_total }} stars collected">{% for i in (1..star_total) %}☆{% endfor %}</div>
+  <nav aria-label="Main navigation" id="navigation">
+    <a href="{{ '/#projects' | relative_url }}">Projects</a>
+    <a href="{{ '/about/' | relative_url }}">About</a>
+    <a href="{{ '/contact/' | relative_url }}">Contact</a>
+  </nav>
+  <button id="play-toggle" disabled type="button" aria-pressed="false">▶ Play</button>
+  <button id="menu-toggle" disabled type="button" aria-label="Toggle navigation" aria-expanded="true" aria-controls="navigation" data-hit>☰</button>
+  <button id="settings-toggle" disabled type="button" aria-label="Game settings" data-hit>⚙</button>
+</header>
+<dialog id="settings">
+  <h2>Game controls</h2>
+  <p>A/D or arrows to move. Space to jump. S or down arrow to drop through a ledge. E to interact. Escape to exit.</p>
+  <p>Jump into the underside of the logo, menu or settings button to press it.</p>
+  <form method="dialog"><button>Close</button></form>
+</dialog>
